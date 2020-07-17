@@ -5,7 +5,11 @@ I’ve been hard stuck at installing my system via opencore for the past few hou
 The problem is, I’m always stuck at the „3. XNU / Kernel Handoff“ as mentioned in „macOS Boot Process“ during the guide.
 More specifically at „[EB|#LOG:EXITBS:START]“. Thanks to the guide i found a few things I could do to overcome this error, sadly none of those worked. So I’m hoping for some sort of other ideas/help that you folks can provide.
 
-
+My system config is as following:
+Crucial MX500 1 TB
+i7 8700k 3,7GhZ 1151
+Asus RoG Maximus X Hero Intel Z370
+Sapphire Radeon RX 580 Pulse
 
 
 Things i tried so far:
