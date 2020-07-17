@@ -18,7 +18,7 @@ Things i tried so far:
 # Booter Issues
 
 ## Disabling DevirtualiseMmio 
-—> 1. try:  Cant get to selection screen (Just Blackscreen) —> 2. try: Getting to selection Screen, selecting „Install Mac OS“ but stuck at same point as always
+—> 1. try:  Cant get to selection screen (Just Blackscreen) —> 2. try: Getting to selection Screen, selecting „Install Mac OS“ but stuck at same point as always --> 3. try (After disabling & removing my additional Ethernet Kext and Adding agdpmod=pikera)- nothing changed.
 
 ## Disabling SetupVirtualMap 1
 -> 1. Try: Getting to Selection Screen, Selecting „Install Mac OS“ but stuck at same point as always
